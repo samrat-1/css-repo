@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    background-color:yellowgreen;
+    width: 500px;
+    height: 400px;
+    overflow: auto; 
+}
+.box{
+    margin: 10px 20px;
+    border: 5px dashed red;
+    padding: 8px;
+    border-radius: 10px;
+    width: 434px;
+    height: 354px;
+    box-sizing: content-box;
+    font-size: 35px;
+    scrollbar-width: none;
+    text-align: justify;
+    overflow: scroll;
+
+}
