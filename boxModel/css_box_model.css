@@ -20,5 +20,6 @@
     scrollbar-width: none;
     text-align: justify;
     overflow: scroll;
+    outline: 4px solid green;
 
 }
