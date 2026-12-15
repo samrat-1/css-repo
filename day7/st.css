@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.box1{
+    height: 50px;
+    width: 50px;
+    background-color: red;
+}
+.box2{
+    height: 50px;
+    width: 50px;
+    background-color: blue;
+}
+.box3{
+    height: 50px;
+    width: 50px;
+    background-color: hsla(120, 100%, 50%, 0.5);
+}
+.box4{
+    height: 50px;
+    width: 50px;
+    background-color: #ff00ff;
+}
+.box5{
+    height: 50px;
+    width: 50px;
+    background-color:rgba(0, 255, 0, 0.2);
+}
+.box6 {
+    height: 100px;
+    width: 100px;
+    background-image: linear-gradient(to bottom, blue 15%, yellow 35%, red 49%);
+}
+.box7 {
+    height: 95px;
+    width: 95px;
+    background-image: radial-gradient(blue, yellow , red);
+}
+.box8 {
+    height: 90px;
+    width: 90px;
+    background-image: conic-gradient(blue, yellow, red);
+}

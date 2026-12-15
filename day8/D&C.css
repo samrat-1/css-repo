@@ -1,0 +1,40 @@
+.xyz p{
+    color: blue;
+}
+/* child selector */
+.card > p{
+    color: red;
+}
+/* sibling selector */
+.card + p{
+    color: green;
+}
+/* general sibling selector */
+h4~ p{
+    color: purple;
+}
+div[title="general sibling"]{
+    color: orange;
+    padding: 10px 20px;
+    background-color: yellow;
+}
+.container{
+    height: 200px;
+    width: 200px;
+    border: 2px solid yellow;
+    border-radius: 50px;
+    background-color: green;
+    box-shadow: 4px 4px 8px greenyellow;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 2s transform;
+}
+.container:hover{
+    transform: scale(1.5) rotate3d(1, 2, 1, 360deg);
+    font-size: 80px;
+    color: blue;
+    /*background-color: darkorange;*/
+   background: radial-gradient(red, yellow, green);
+}

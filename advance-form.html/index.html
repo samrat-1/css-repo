@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="header-icon">🎓</div>
+        <h1>Student Task Form</h1>
+        <p>HTML Forms Practice — Day 4 & Day 5</p>
+    </header>
+
+    <form id="studentForm">
+
+        <!-- BASIC INPUTS -->
+
+        <fieldset>
+            <legend>📋 Basic Inputs</legend>
+
+            <div class="form-row">
+                <label for="fullname">👤 Full Name <span>*</span></label>
+                <div class="input-area">
+                    <input type="text" id="fullname"
+                    placeholder="Enter your full name" required>
+                    <small>ⓘ Required.</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="password">🔒 Password <span>*</span></label>
+                <div class="input-area">
+                    <div class="password-box">
+                        <input type="password" id="password"
+                        placeholder="Enter a secure password"
+                        minlength="6" required>
+                        <button type="button" id="togglePassword"
+                        class="eye-btn">◉</button>
+                    </div>
+                    <small>ⓘ Required. Use at least 6 characters.</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="email">✉ Email Address <span>*</span></label>
+                <div class="input-area">
+                    <input type="email" id="email"
+                    placeholder="example@email.com" required>
+                    <small>ⓘ Enter a valid email address.</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="age"># Age</label>
+                <div class="input-area">
+                    <input type="number" id="age"
+                    placeholder="Enter your age" min="1" max="120">
+                    <small>ⓘ Enter a number (e.g., 15, 20, 30).</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="phone">☎ Phone Number</label>
+                <div class="input-area">
+                    <input type="tel" id="phone"
+                    placeholder="+977 98XXXXXXXX"
+                    pattern="^\+?[0-9\s-]{7,15}$">
+                    <small>ⓘ Enter a valid phone number.</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="portfolio">🔗 Portfolio URL</label>
+                <div class="input-area">
+                    <input type="url" id="portfolio"
+                    placeholder="https://yourwebsite.com">
+                    <small>ⓘ URL must start with http:// or https://.</small>
+                </div>
+            </div>
+
+        </fieldset>
+
+
+        <!-- ADVANCED FORM ELEMENTS -->
+
+        <fieldset>
+            <legend>⚙ Advanced Form Elements</legend>
+
+            <div class="form-row">
+                <label>👥 Gender</label>
+                <div class="input-area options">
+                    <label>
+                        <input type="radio" name="gender"
+                        value="Male" checked> Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                        value="Female"> Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                        value="Other"> Other
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label>📝 Skills</label>
+                <div class="input-area options">
+                    <label>
+                        <input type="checkbox" name="skills"
+                        value="HTML"> HTML
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills"
+                        value="CSS"> CSS
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills"
+                        value="JavaScript"> JavaScript
+                    </label>
+                    <small>ⓘ You can select one or more skills.</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="course">🎓 Course Level</label>
+                <div class="input-area">
+                    <select id="course">
+                        <option value="Beginner">Beginner</option>
+                        <option value="Intermediate">Intermediate</option>
+                        <option value="Advanced">Advanced</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="about">▤ About You</label>
+                <div class="input-area">
+                    <textarea id="about"
+                    placeholder="Write a short introduction"></textarea>
+                    <small>ⓘ Write 2–4 sentences about yourself.</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="assignment">⬆ Upload Assignment</label>
+                <div class="input-area">
+                    <input type="file" id="assignment"
+                    accept=".html,.pdf,.zip">
+                    <small>ⓘ Upload your assignment file.</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label>⚙ Hidden Input</label>
+                <div class="input-area">
+                    <div class="hidden-info">
+                        Hidden Input: assignment_id = HTML-D4D5
+                    </div>
+                    <input type="hidden" id="assignmentId"
+                    value="HTML-D4D5">
+                    <small>ⓘ This value is sent with the form.</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="date">▦ Date of Submission</label>
+                <div class="input-area">
+                    <input type="date" id="date">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="satisfaction">☆ Satisfaction Level</label>
+                <div class="input-area">
+                    <div class="range-box">
+                        <input type="range" id="satisfaction"
+                        min="1" max="10" value="7">
+                        <strong id="rangeValue">7 / 10</strong>
+                    </div>
+                    <small>ⓘ Rate your satisfaction from 1 (lowest)
+                    to 10 (highest).</small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="theme">◉ Favorite Theme Color</label>
+                <div class="input-area color-box">
+                    <input type="color" id="theme" value="#713cf6">
+                    <small>Choose a color you like for a website theme.</small>
+                </div>
+            </div>
+
+        </fieldset>
+
+
+        <!-- FORM BUTTONS -->
+
+        <fieldset class="buttons-field">
+            <legend>⚑ Form Buttons</legend>
+
+            <div class="buttons">
+                <button type="submit" class="submit-btn">
+                    ➤ Submit
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    ↻ Reset
+                </button>
+
+                <button type="button" class="normal-btn"
+                id="normalButton">
+                    ➤ Button
+                </button>
+            </div>
+        </fieldset>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

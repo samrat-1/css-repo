@@ -1,0 +1,307 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e6edff, #f3f0ff);
+    padding: 20px;
+    color: #20243a;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header-icon {
+    font-size: 35px;
+}
+
+header h1 {
+    font-size: 27px;
+    color: #192b58;
+    margin-bottom: 5px;
+}
+
+header p {
+    display: inline-block;
+    background: #e4edff;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* FIELDSET */
+
+fieldset {
+    border: 1px solid #b9bdc9;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    background: #d8e8ff;
+    color: #17366b;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* FORM ROWS */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    align-items: start;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.form-row > label {
+    font-size: 14px;
+    font-weight: bold;
+    padding-top: 9px;
+}
+
+.form-row > label span {
+    color: red;
+}
+
+.input-area {
+    width: 100%;
+}
+
+/* INPUTS */
+
+input:not([type="radio"]):not([type="checkbox"]):not([type="range"]):not([type="color"]):not([type="file"]),
+select,
+textarea {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #c4c7cf;
+    border-radius: 6px;
+    font-size: 13px;
+    font-family: inherit;
+    background: white;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #4385df;
+    box-shadow: 0 0 3px rgba(67,133,223,0.4);
+}
+
+textarea {
+    min-height: 75px;
+    resize: vertical;
+}
+
+/* SMALL TEXT */
+
+small {
+    display: block;
+    font-size: 11px;
+    color: #626b7b;
+    margin-top: 5px;
+}
+
+/* PASSWORD */
+
+.password-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #c4c7cf;
+    border-radius: 6px;
+    padding-right: 8px;
+}
+
+.password-box input {
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.eye-btn {
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+/* RADIO AND CHECKBOX */
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    padding: 5px 0;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.options input {
+    accent-color: #2879e9;
+}
+
+/* SELECT */
+
+select {
+    cursor: pointer;
+}
+
+/* HIDDEN INPUT DISPLAY */
+
+.hidden-info {
+    background: #eee9ff;
+    color: #47328b;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* RANGE */
+
+.range-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.range-box input {
+    flex: 1;
+    accent-color: #2879e9;
+    cursor: pointer;
+}
+
+.range-box strong {
+    background: #e5efff;
+    color: #24538f;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* COLOR */
+
+.color-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.color-box input {
+    width: 45px;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+/* FILE INPUT */
+
+input[type="file"] {
+    width: 100%;
+    font-size: 12px;
+}
+
+/* BUTTONS */
+
+.buttons-field {
+    margin-bottom: 0;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.buttons button {
+    border: none;
+    color: white;
+    padding: 11px 25px;
+    min-width: 150px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.buttons button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.submit-btn {
+    background: #168447;
+}
+
+.reset-btn {
+    background: #ce343d;
+}
+
+.normal-btn {
+    background: #2678e8;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .form-row > label {
+        padding-top: 0;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .buttons button {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
